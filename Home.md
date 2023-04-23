@@ -6,6 +6,13 @@ Godot supports multip le programming languages-
 * GDScript
 * Visual scripting (not anymore used in the newest verison)
 
-Engine itself is written using C++ and allows user to add modules or change existing ones
+Engine itself is written using C++ and allows user to add modules or change existing ones.
+To create this prototype I red [official documentation](https://docs.godotengine.org/en/3.5/) of Godot 3.5, and explicitly [documentation on C# in Godot](https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/c_sharp_basics.html) to learn how to connect and use it. To learn how to build and work with an engine itself I watched [this video](https://www.youtube.com/watch?v=RinPLX_Ei_o) to find out how to build Godot with C# module and [this playlist](https://www.youtube.com/playlist?list=PLZ2NyOcFnfQOko5ZysZeGkH3bfw2UtbOK) to understand how to implement and connect your own C++ modules
 
 **Evaluation proposal:** Implement the same task solution on C++ and C# in Godot game engine to compare it efficiency in time it took to complete the task. As a testing task I will implement N-Queen solver.
+
+**N-Queen problem:** The N-Queens problem is a classic puzzle and mathematical problem in which a set of N chess queens have to be placed on an N x N chessboard, such that no two queens threaten each other.
+
+**Relevance:** Godot game engine is free and open-source, which makes it accessible and affordable for indie developers and game studious (Salmela.T.(2022)). It is being constantly updated and improved since 2014 till current moment(2023) not only by developers, but also by the community who are adding modules, documentation and tutorials (Flomén, R.,Gustafsson, M.(2020)).
+* Salmela, T. (2022). Game development using the open-source Godot Game Engine.
+* Flomén, R., & Gustafsson, M. (2020). Game developer experience: A cognitive task analysis with different game engines.
